@@ -1,0 +1,41 @@
+{
+ "format": "rasterViewer-spikes-1",
+ "n_spikes": 61712383,
+ "tick0": 59055,
+ "tick_escapes": [],
+ "checksums": {
+  "sum_ticks": 2283342659814268,
+  "sum_rows": 143667036775,
+  "sum_rows_x_index_mod_1024": 73488699825716,
+  "first_tick": 59055,
+  "last_tick": 72924330
+ },
+ "streams": {
+  "ticks": {
+   "raw_bytes": 61712382,
+   "parts": [
+    {
+     "file": "spikes_ticks.gz.00",
+     "bytes": 19293486
+    }
+   ]
+  },
+  "rows": {
+   "raw_bytes": 123424766,
+   "parts": [
+    {
+     "file": "spikes_rows.gz.00",
+     "bytes": 45000000
+    },
+    {
+     "file": "spikes_rows.gz.01",
+     "bytes": 45000000
+    },
+    {
+     "file": "spikes_rows.gz.02",
+     "bytes": 6944984
+    }
+   ]
+  }
+ }
+}
